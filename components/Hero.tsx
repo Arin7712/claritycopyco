@@ -4,7 +4,7 @@ import Image from 'next/image'
 
 const Hero = () => {
   return (
-    <div className='py-4 px-6 lg:px-[3rem] flex flex-col gap-6 items-center justify-center lg:pt-[10rem] md:pt-[6rem] pt-10'>
+    <div className='py-4 px-6 lg:px-[3rem] flex flex-col gap-5 items-center justify-center lg:pt-[10rem] md:pt-[6rem] pt-10'>
       <div className='md:max-w-3xl text-center'>
         <h1 className='font-medium md:text-5xl text-3xl'>Transform Your Words into Powerful Connections</h1>
       </div>
